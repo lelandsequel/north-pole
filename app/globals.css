@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Minimal global surface for the standalone NORTH POLE app.
+   The product itself is inline-styled against the OMNIS dark tokens (see
+   components/omnis/ui.tsx — T.bg, T.ink, etc.), so this file only needs to set
+   the page base + expose the two design tokens the body reads. */
+
+:root {
+  --bg: #0c0e15;
+  --text-primary: #e7e7ea;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans, Inter, system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
